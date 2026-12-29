@@ -1,0 +1,5 @@
+# Copy these two lines into local.properties (Android Studio creates that file).
+# Find both in Supabase under Project Settings > API Keys.
+# Use the publishable (or legacy "anon") key. Never put the secret or service_role key in an app.
+SUPABASE_URL=https://your-project-ref.supabase.co
+SUPABASE_KEY=your-publishable-key

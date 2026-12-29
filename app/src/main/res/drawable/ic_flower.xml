@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:rotation="0">
+        <path android:fillColor="#9A7B3F" android:pathData="M54,54 C45,45.5 48,31 54,28 C60,31 63,45.5 54,54 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="45">
+        <path android:fillColor="#9A7B3F" android:pathData="M54,54 C45,45.5 48,31 54,28 C60,31 63,45.5 54,54 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="90">
+        <path android:fillColor="#9A7B3F" android:pathData="M54,54 C45,45.5 48,31 54,28 C60,31 63,45.5 54,54 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="135">
+        <path android:fillColor="#9A7B3F" android:pathData="M54,54 C45,45.5 48,31 54,28 C60,31 63,45.5 54,54 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="180">
+        <path android:fillColor="#9A7B3F" android:pathData="M54,54 C45,45.5 48,31 54,28 C60,31 63,45.5 54,54 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="225">
+        <path android:fillColor="#9A7B3F" android:pathData="M54,54 C45,45.5 48,31 54,28 C60,31 63,45.5 54,54 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="270">
+        <path android:fillColor="#9A7B3F" android:pathData="M54,54 C45,45.5 48,31 54,28 C60,31 63,45.5 54,54 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="315">
+        <path android:fillColor="#9A7B3F" android:pathData="M54,54 C45,45.5 48,31 54,28 C60,31 63,45.5 54,54 Z" />
+    </group>
+</vector>
